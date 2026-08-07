@@ -1,9 +1,9 @@
-﻿/* ── RESET & VARIABELEN ── */
+/* ── RESET & VARIABELEN ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:      #1a2e1a;
-  --bg2:     #162614;
+  --bg:      #438e4b;
+  --bg2:     #397940;
   --accent:  #22c55e;
   --white:   #ffffff;
   --white70: rgba(255,255,255,0.70);
@@ -52,9 +52,9 @@ body::before {
   top: 0;
   width: 100%;
   z-index: 200;
-  background: rgba(26, 46, 26, 0.97);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(255,255,255,0.10);
+  border-bottom: 1px solid rgba(0,0,0,0.08);
 }
 
 .nav-inner {
@@ -69,7 +69,7 @@ body::before {
   align-items: center;
   gap: 9px;
   text-decoration: none;
-  color: var(--white);
+  color: var(--bg);
   font-size: 1.15rem;
   font-weight: 500;
 }
@@ -81,7 +81,7 @@ body::before {
   list-style: none;
 }
 .nav-links a {
-  color: #ffffff;
+  color: var(--bg);
   text-decoration: none;
   font-size: 0.93rem;
   transition: color 0.2s;
@@ -101,7 +101,7 @@ body::before {
   display: block;
   width: 24px;
   height: 2px;
-  background: var(--white);
+  background: var(--bg);
   border-radius: 2px;
 }
 
