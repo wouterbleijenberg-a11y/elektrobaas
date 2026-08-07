@@ -516,14 +516,10 @@ body::before {
   .ba-slider { min-height: 260px; }
 }
 
-@media (max-width: 520px) {
-  .diensten-grid { grid-template-columns: 1fr 1fr; }
+@media (max-width: 600px) {
+  .diensten-grid { grid-template-columns: 1fr; }
   .hero-btns { flex-direction: column; }
   .btn-primary, .btn-outline { text-align: center; }
-}
-
-@media (max-width: 380px) {
-  .diensten-grid { grid-template-columns: 1fr; }
 }
 
 /* ── OVER MIJ ── */
