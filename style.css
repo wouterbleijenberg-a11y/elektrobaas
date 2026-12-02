@@ -643,3 +643,22 @@ body::before {
 }
 .faq-item[open] summary::after { content: "−"; }
 .faq-item p { color: var(--white70); font-size: 0.94rem; line-height: 1.7; padding-bottom: 18px; }
+.faq-more { margin-top: 28px; color: var(--white70); }
+.faq-more a, .kb-section .section-sub a { color: var(--white); font-weight: 700; text-decoration: underline; }
+
+/* ── KENNISBANK ── */
+.kb-section { padding-top: 140px; }
+.kb-inner { max-width: 860px; }
+.kb-section h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; }
+.kb-item {
+  background: var(--bg2);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  margin-bottom: 16px;
+}
+.kb-section .kb-item h2 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; letter-spacing: 0; }
+.kb-item p { color: var(--white70); line-height: 1.75; }
+.kb-cta { margin-top: 40px; padding: 30px 26px; border-radius: var(--radius); background: rgba(0,0,0,0.15); }
+.kb-section .kb-cta h2 { font-size: 1.4rem; }
+.kb-cta p { color: var(--white70); margin-bottom: 20px; }
